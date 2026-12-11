@@ -4,3 +4,5 @@ Section: BSAI FALL 2026
 ## About
 This repository contains my practice work for the AICT lab on
 version control with Git and GitHub.
+MY NAME IS ANAMTA NOOR
+MY ROLL NO IS 265073
